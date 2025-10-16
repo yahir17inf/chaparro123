@@ -1,0 +1,104 @@
+/* ===== RESET ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+
+/* COLORES */
+:root{
+  --rojo:#c0392b;
+  --negro:#000;
+  --blanco:#fff;
+  --card-bg:#ffffff;
+}
+
+/* ===== BODY ===== */
+body{
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg,var(--rojo) 0%,var(--negro) 100%);
+  color: var(--blanco);
+  min-height: 100vh;
+}
+
+/* ===== HEADER / NAVBAR ===== */
+.header{
+  position: relative;
+  background: rgba(0,0,0,0.7);
+}
+.header-inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 20px;
+}
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-img{height:56px;width:auto;border-radius:6px;object-fit:cover}
+.logo-text{font-weight:700;font-size:1.15rem;color:var(--blanco)}
+.frase{flex:1;text-align:center;font-weight:600;color:var(--blanco)}
+
+/* ===== BOTON MENU ===== */
+.menu-btn{
+  background: var(--rojo);
+  color: var(--blanco);
+  border:0;
+  padding:10px 14px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:700;
+  transition:transform .18s ease,background .18s ease;
+}
+.menu-btn:hover{transform:scale(1.03);background:#e74c3c}
+
+/* ===== MENU DESPLEGABLE ===== */
+.menu{
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  background:rgba(0,0,0,0.96);
+  display:flex;align-items:center;justify-content:center;
+  z-index:1200;pointer-events:none;opacity:0;
+  transition:opacity .45s ease, pointer-events .01s linear .45s, transform .45s ease;
+  clip-path:circle(0% at calc(100% - 40px) 20px);
+}
+.menu.open{pointer-events:auto;opacity:1;clip-path:circle(150% at calc(100% - 40px) 20px)}
+.menu ul{list-style:none;text-align:center;padding:0}
+.menu a{display:block;color:var(--blanco);text-decoration:none;font-size:2rem;padding:12px 20px;transition:color .18s}
+.menu a:hover{color:var(--rojo)}
+
+/* ===== SECCIÓN CONTACTO ===== */
+.contacto{max-width:1200px;margin:36px auto;padding:20px;text-align:center}
+.contacto h1{font-size:2.4rem;margin-bottom:8px;color:var(--blanco)}
+.contacto .sub{margin-bottom:28px;color:rgba(255,255,255,.9)}
+
+/* TARJETAS DE INFORMACION */
+.info-cards{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+  margin-bottom:40px;
+}
+.info-item{
+  background: var(--card-bg);
+  color: var(--negro);
+  padding: 22px;
+  border-radius: 14px;
+  min-width: 220px;
+  flex:1;
+  transition: transform .35s cubic-bezier(.2,.9,.3,1), box-shadow .35s;
+  cursor:default;
+}
+.info-item:hover{
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0,0,0,.25);
+}
+.info-item h2{color:var(--rojo);margin-bottom:12px;font-size:1.25rem}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+  .frase{display:none}
+  .info-cards{flex-direction:column;align-items:center}
+  .menu a{font-size:1.6rem}
+}

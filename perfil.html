@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perfil de Carreras - Instituto Dionisio de Herrera</title>
+  <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo Instituto" class="logo-img">
+        <span class="logo-text">DIONISIO DE HERRERA</span>
+      </div>
+
+      <div class="frase">Formando líderes para un futuro brillante</div>
+
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    </div>
+
+    <!-- menú desplegable (pantalla completa) -->
+    <nav id="menu" class="menu" aria-hidden="true">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+         <li><a href="actividades.html">Actividades</a></li>
+        <li><a href="oferta.html">Oferta Académica</a></li>
+        
+        <li><a href="perfil.html" class="active">Perfil</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO: PERFIL DE CARRERAS -->
+  <main>
+    <section class="perfil">
+      <h1>Perfil de Estudiantes por Carrera</h1>
+      <p class="sub">A continuación encontraremos el perfil recomendado para los estudiantes de cada carrera.</p>
+
+      <div class="cards-container">
+        <!-- 1) Educación Básica -->
+        <article class="card">
+          <h2>Educación Básica (Tercer Ciclo)</h2>
+          <ul class="qualities">
+            <li>Curioso y con ganas de aprender</li>
+            <li>Responsable con sus tareas y materiales</li>
+            <li>Respetuoso y empático</li>
+            <li>Persistente y con actitud positiva</li>
+            <li>Pensamiento crítico y creativo</li>
+          </ul>
+        </article>
+
+        <!-- 2) Informática -->
+        <article class="card">
+          <h2>Bachillerato Técnico Profesional en Informática</h2>
+          <ul class="qualities">
+            <li>Curiosidad y ganas de aprender</li>
+            <li>Pensamiento lógico y analítico</li>
+            <li>Paciencia y persistencia</li>
+            <li>Habilidades técnicas básicas</li>
+            <li>Mentalidad de resolución</li>
+          </ul>
+        </article>
+
+        <!-- 3) Contaduría y Finanzas -->
+        <article class="card">
+          <h2>Bachillerato Técnico Profesional en Contaduría y Finanzas</h2>
+          <ul class="qualities">
+            <li>Responsabilidad</li>
+            <li>Disciplina</li>
+            <li>Ética Profesional</li>
+            <li>Organización</li>
+            <li>Habilidades numericas</li>
+          </ul>
+        </article>
+
+        <!-- 4) Ciencias y Humanidades (Acelerado) -->
+        <article class="card">
+          <h2>Bachillerato en Ciencias y Humanidades</h2>
+          <ul class="qualities">
+            <li>Reflexivo</li>
+            <li>Comunicativo</li>
+            <li>Crítico</li>
+            <li> Creativo</li>
+            <li>Interés por lo social</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="menu.js"></script>
+</body>
+</html>
+

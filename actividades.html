@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Actividades Extracurriculares - Instituto Dionisio de Herrera</title>
+  <link rel="stylesheet" href="actividades.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+
+  <!-- NAV -->
+  <header class="navbar">
+    <a class="logo" href="Pagina.html" aria-label="Ir al inicio">
+      <img src="logo.jpg" alt="Logo del Instituto" class="logo__img" width="56" height="56">
+      <span class="logo__name">DIONISIO DE HERRERA</span>
+    </a>
+
+    <p class="frase">Creatividad y Aprendizaje</p>
+
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+      <span aria-hidden="true">☰</span> Menú
+    </button>
+
+    <!-- MENÚ DESPLEGABLE -->
+    <nav id="menu" class="menu" aria-label="Navegación principal" aria-hidden="true">
+      <ul class="menu__list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a class="is-active" href="actividades.html" aria-current="page">Actividades</a></li>
+        <li><a href="oferta.html">Oferta Académica</a></li>
+        <li><a href="perfil.html">Perfil</a></li>
+        <li><a href="contacto.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap" id="contenido" tabindex="-1">
+    <section class="hero">
+      <h1 class="hero__title">Actividades Extracurriculares</h1>
+      <p class="hero__sub">Descubre las actividades que hacen de nuestro instituto un lugar lleno de creatividad, diversión y aprendizaje.</p>
+    </section>
+
+    <section class="cards">
+      <!-- 1 Sombrero Loco -->
+      <article class="card" tabindex="0" aria-label="Concurso de Sombrero Loco">
+        <div class="card__inner">
+          <div class="card__face card__face--front">Concurso de Sombrero Loco</div>
+          <div class="card__face card__face--back">
+            <p>Actividad llena de imaginación donde los estudiantes diseñan los sombreros más originales y coloridos.</p>
+            <img src="sombrero.jpg" alt="Concurso de Sombrero Loco" loading="lazy">
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 Día de Color -->
+      <article class="card" tabindex="0" aria-label="Día de Color">
+        <div class="card__inner">
+          <div class="card__face card__face--front">Día de Color</div>
+          <div class="card__face card__face--back">
+            <p>Los estudiantes pueden asistir con ropa casual. Con un aporte de 10 Lps se apoya al Gobierno Estudiantil y proyectos de la comunidad.</p>
+            <img src="colo.jpg" alt="Día de Color" loading="lazy">
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 Día de Pijama -->
+      <article class="card" tabindex="0" aria-label="Día de Pijama">
+        <div class="card__inner">
+          <div class="card__face card__face--front">Día de Pijama</div>
+          <div class="card__face card__face--back">
+            <p>Una jornada divertida en la que todos asisten con sus pijamas favoritas para convivir en un ambiente relajado.</p>
+            <img src="pijama.jpg" alt="Día de Pijama" loading="lazy">
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 Movie Day -->
+      <article class="card" tabindex="0" aria-label="Movie Day">
+        <div class="card__inner">
+          <div class="card__face card__face--front">Movie Day</div>
+          <div class="card__face card__face--back">
+            <p>Salida especial al cine para compartir una experiencia única con compañeros y docentes.</p>
+            <img src="movie1.jpg" alt="Movie Day" loading="lazy">
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 Calcetines Locos -->
+      <article class="card" tabindex="0" aria-label="Día de Calcetines Locos">
+        <div class="card__inner">
+          <div class="card__face card__face--front">Día de Calcetines Locos</div>
+          <div class="card__face card__face--back">
+            <p>Usamos calcetines de colores o desparejados para promover la inclusión y respeto hacia todas las personas.</p>
+            <img src="cal.jpg" alt="Día de Calcetines Locos" loading="lazy">
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 Día del Niño -->
+      <article class="card" tabindex="0" aria-label="Día del Niño">
+        <div class="card__inner">
+          <div class="card__face card__face--front">Día del Niño</div>
+          <div class="card__face card__face--back">
+            <p>Celebración dedicada a los niños con actividades recreativas y educativas dentro del instituto.</p>
+            <img src="nino.jpg" alt="Día del Niño" loading="lazy">
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+    <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">×</button>
+    <img class="lightbox__img" id="lightboxImg" alt="">
+    <p class="lightbox__cap" id="lightboxCap"></p>
+  </div>
+
+  <script src="actividades.js" defer></script>
+</body>
+</html>
+
+</html>

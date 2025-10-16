@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oferta Académica - Instituto Dionisio de Herrera</title>
+  <link rel="stylesheet" href="oferta.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACION -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo2.jpg" alt="Logo del Instituto" class="logo-img">
+      <span class="nombre-instituto">DIONISIO DE HERRERA</span>
+    </div>
+    <div class="frase">Educación y futuro</div>
+    <button class="menu-btn" id="menuBtn">Menú</button>
+  </header>
+
+  <!-- MENU DESPLEGABLE -->
+  <div id="menu" class="menu-overlay">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+      <li><a href="actividades.html">Actividades</a></li>
+      <li><a href="oferta.html">Oferta Académica</a></li>
+      <li><a href="perfil.html">Perfil</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <section class="oferta">
+      <h2>Oferta Académica</h2>
+
+      <!-- Educación Básica -->
+      <button class="accordion">Tercer Ciclo Educación Básica</button>
+      <div class="panel">
+        <p>Brindamos educación básica de calidad en 7.º, 8.º y 9.º grado, enfocada en el desarrollo integral de los estudiantes.</p>
+        <p><strong>Duración:</strong> 3 años</p>
+        <p><strong>Jornadas:</strong> Matutina / Distancia</p>
+      </div>
+
+      <!-- Informática -->
+      <button class="accordion">Bachillerato Técnico Profesional en Informática</button>
+      <div class="panel">
+        <p>Formando profesionales en tecnología, programación y sistemas computacionales.</p>
+        <p><strong>Duración:</strong> 3 años</p>
+        <p><strong>Jornadas:</strong> Matutina / Distancia</p>
+        <p><strong>Perfil del estudiante:</strong> Creativo, lógico, con pasión por la tecnología y la innovación.</p>
+        <img src="info1.jpg" alt="Informática" class="img-panel">
+      </div>
+
+      <!-- Contaduría y Finanzas -->
+      <button class="accordion">Bachillerato Técnico Profesional en Contaduría y Finanzas</button>
+      <div class="panel">
+        <p>Preparando expertos en contabilidad, finanzas y gestión administrativa.</p>
+        <p><strong>Duración:</strong> 3 años</p>
+        <p><strong>Jornadas:</strong> Matutina / Distancia</p>
+        <p><strong>Perfil del estudiante:</strong> Analítico, responsable y con habilidades numéricas y financieras.</p>
+        <img src="conta1.jpg" alt="Contaduría y Finanzas" class="img-panel">
+      </div>
+
+      <!-- Ciencias y Humanidades -->
+      <button class="accordion">Bachillerato en Ciencias y Humanidades</button>
+      <div class="panel">
+        <p>Fomentando pensamiento crítico, valores y desarrollo integral del estudiante.</p>
+        <p><strong>Duración:</strong> 2 años</p>
+        <p><strong>Jornadas:</strong> Matutina / Distancia</p>
+        <p><strong>Perfil del estudiante:</strong> Reflexivo, comunicativo, creativo y con interés por las ciencias sociales.</p>
+        <img src="bch1.jpg" alt="Ciencias y Humanidades" class="img-panel">
+      </div>
+
+    </section>
+  </main>
+
+  <script src="oferta.js"></script>
+  <script>
+    // MENÚ DESPLEGABLE
+    const menuBtn = document.getElementById("menuBtn");
+    const menu = document.getElementById("menu");
+
+    menuBtn.addEventListener("click", () => {
+      if (menu.style.left === "0px") {
+        menu.style.left = "-100%";
+      } else {
+        menu.style.left = "0px";
+      }
+    });
+  </script>
+</body>
+</html>

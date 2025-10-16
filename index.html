@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>C.E.M.N.G Instituto Dionisio de Herrera</title>
+  <meta name="description" content="Formando líderes para un futuro brillante. Conoce la oferta académica y actividades del Instituto Dionisio de Herrera." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Pre-carga (opcional, mejora la 1ª impresión del hero) -->
+  <link rel="preload" as="image" href="fondo1.jpg">
+  <link rel="preload" as="image" href="fondo2.jpg">
+  <link rel="preload" as="image" href="fondo3.jpg">
+  <link rel="preload" as="image" href="fondo4.jpg">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a class="nav-left" href="Pagina.html" aria-label="Ir al inicio">
+      <img src="logo2.jpg" alt="Logo del Instituto" class="logo-img" width="56" height="56">
+      <span class="nombre">C.E.M.N.G DIONISIO DE HERRERA</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <span aria-hidden="true">☰</span> Menú
+    </button>
+  </header>
+
+  <!-- MENÚ DESPLEGABLE -->
+  <nav class="menu-desplegable" id="menu" aria-hidden="true" aria-label="Navegación principal">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+      <li><a href="actividades.html">Actividades</a></li>
+      <li><a href="oferta.html">Oferta Académica</a></li>
+      <li><a href="perfil.html">Perfil</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero" role="img" aria-label="Campus del Instituto Dionisio de Herrera">
+    <div class="hero__overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Bienvenidos al Instituto Dionisio de Herrera</h1>
+      <p class="hero-sub">Formando líderes para un futuro brillante</p>
+      <a href="oferta.html" class="hero-btn">Conoce nuestra Oferta Académica</a>
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script src="index.js" defer></script>
+</body>
+</html>

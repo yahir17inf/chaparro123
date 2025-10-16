@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto — Instituto Dionisio de Herrera</title>
+  <meta name="description" content="Dirección, teléfono, correo y redes del Instituto Dionisio de Herrera. Encuéntranos en Barrio Abajo, Tegucigalpa." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contacto.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="Pagina.html" aria-label="Ir al inicio">
+        <img src="logo.jpg" alt="Logo del Instituto Dionisio de Herrera" class="logo-img" width="96" height="96" loading="eager">
+        <span class="logo-text">Dionisio de Herrera</span>
+      </a>
+
+      <p class="frase" aria-label="Lema institucional">
+        Formando líderes para un futuro brillante
+      </p>
+
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="menu">
+        <span class="menu-btn__icon" aria-hidden="true">☰</span>
+        <span class="menu-btn__text">Menú</span>
+      </button>
+    </div>
+
+    <nav id="menu" class="menu" aria-label="Navegación principal" aria-hidden="true">
+      <ul class="menu-list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="actividades.html">Actividades</a></li>
+        <li><a href="oferta.html">Oferta Académica</a></li>
+        <li><a href="perfil.html">Perfil</a></li>
+        <li><a class="active" href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="contenido" class="main" tabindex="-1">
+    <section class="contacto section">
+      <header class="section-header">
+        <h1 class="section-title">Contacto</h1>
+        <p class="section-sub">Puedes comunicarte con nosotros a través de los siguientes medios.</p>
+      </header>
+
+      <!-- TARJETAS DE INFORMACIÓN -->
+      <div class="info-cards" role="list">
+        <article class="info-item" role="listitem">
+          <div class="info-icon" aria-hidden="true">📍</div>
+          <h2 class="info-title">Dirección</h2>
+          <p class="info-text">
+            Barrio Abajo, Tegucigalpa, frente al parque Herrera, contiguo a la Iglesia El Calvario.
+          </p>
+        </article>
+
+        <article class="info-item" role="listitem">
+          <div class="info-icon" aria-hidden="true">📞</div>
+          <h2 class="info-title">Teléfono</h2>
+          <p class="info-text">
+            <a href="tel:+50433901979" class="link">+504 3390-1979</a><br>
+            <span>Lic. Michelle Ortega</span>
+          </p>
+        </article>
+
+        <article class="info-item" role="listitem">
+          <div class="info-icon" aria-hidden="true">✉️</div>
+          <h2 class="info-title">Correo</h2>
+          <p class="info-text">
+            <a href="mailto:educacionmedia011@gmail.com" class="link">educacionmedia011@gmail.com</a>
+          </p>
+        </article>
+
+        <article class="info-item" role="listitem">
+          <div class="info-icon" aria-hidden="true">📘</div>
+          <h2 class="info-title">Facebook</h2>
+          <p class="info-text">
+            <a class="link" href="https://www.facebook.com/share/1BbeTcfTod/" target="_blank" rel="noopener noreferrer">
+              Instituto Dionisio de Herrera
+            </a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN / MAPA -->
+    <section class="ubicacion section">
+      <header class="section-header">
+        <h2 class="section-title">Ubicación</h2>
+        <p class="section-sub">Haz clic para abrir la ubicación en Google Maps.</p>
+      </header>
+
+      <div class="map">
+        <a class="map-link" href="https://maps.app.goo.gl/5n1TH4jSk6r3T9AJA" target="_blank" rel="noopener noreferrer">
+          <picture>
+            <source srcset="colegio.webp" type="image/webp">
+            <img
+              src="colegio.jpg"
+              alt="Ubicación del Instituto en Barrio Abajo, Tegucigalpa"
+              width="1280" height="720"
+              loading="lazy"
+              class="map-img"
+              onerror="this.onerror=null; this.src='mapa-ubicacion.jpg';"
+            />
+          </picture>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; <span id="y"></span> Instituto Dionisio de Herrera. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- SEO LOCAL / ESTRUCTURADO -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"EducationalOrganization",
+    "name":"Instituto Dionisio de Herrera",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Tegucigalpa",
+      "addressRegion":"FM",
+      "addressCountry":"HN",
+      "streetAddress":"Barrio Abajo, frente al parque Herrera, contiguo a la Iglesia El Calvario"
+    },
+    "telephone":"+50433901979",
+    "email":"educacionmedia011@gmail.com",
+    "url":"https://example.com/Contacto",
+    "sameAs":["https://www.facebook.com/share/1BbeTcfTod/"]
+  }
+  </script>
+
+  <script>
+    // año dinámico en footer (sin dependencias)
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+  <script src="menu.js" defer></script>
+</body>
+</html>
